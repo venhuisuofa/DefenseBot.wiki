@@ -1,7 +1,7 @@
 In attendance: venhuis, rbrewer, alanzhao
 forumexplorer sick today, communicated through slack
 
-Project Proposal is due at 10PM
+Project Proposal is due at 10PM - submitted pdf ProjectProposal
 
 PP: https://docs.google.com/document/d/12SI0-IhDlRsmsH9jL39D9PYaQAe37p3ST1NuDN3eGLg/edit
 
